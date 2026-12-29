@@ -4,7 +4,7 @@
 
 Construyo software con IA para problemas concretos de empresas: agentes que atienden por WhatsApp, sistemas que facturan solos y plataformas que gestionan turnos sin que nadie levante el teléfono. Uso agentes de IA (Claude y Codex/GPT) como equipo de desarrollo: unos programan, otros revisan y verifican, y yo dirijo el proceso.
 
-Fundador de [Kiersys Technologies](https://kiersys.com). Más de 8 años en IT, 4 liderando el área de una empresa logística con 30 sucursales.
+Fundador de [Kiersys Technologies](https://kiersys.com). Más de 5 años en IT, 4 liderando el área de una empresa logística con 30 sucursales.
 
 ---
 
